@@ -1,0 +1,285 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #f5f9ff, #e3f2fd);
+    color: #1f2d3d;
+}
+
+header {
+    background: linear-gradient(135deg, #0d47a1, #1976d2);
+    color: white;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+nav {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 16px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.brand {
+    font-size: 1.3rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    margin-left: 18px;
+    font-weight: 500;
+}
+
+main {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 40px 24px 60px;
+}
+
+.hero {
+    text-align: center;
+    margin-bottom: 32px;
+}
+
+.hero h1 {
+    margin-bottom: 10px;
+    font-size: 2rem;
+    color: #0d47a1;
+}
+
+.hero p {
+    margin: 0;
+    color: #5a6b7d;
+    font-size: 1rem;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(240px, 1fr));
+    gap: 24px;
+}
+
+.card {
+    text-decoration: none;
+    color: inherit;
+    background: white;
+    border-radius: 18px;
+    padding: 28px 20px;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.12);
+}
+
+.icon {
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+.card h3 {
+    margin: 8px 0;
+    color: #0d47a1;
+}
+
+.card p {
+    color: #607080;
+    margin: 0 0 14px;
+}
+
+.btn {
+    display: inline-block;
+    background: #1976d2;
+    color: white;
+    padding: 10px 16px;
+    border-radius: 999px;
+    font-weight: 600;
+}
+
+.container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 24px;
+}
+
+.box {
+    background: white;
+    padding: 32px;
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+    width: 100%;
+    max-width: 460px;
+}
+
+.box h2 {
+    margin-top: 0;
+    color: #0d47a1;
+    text-align: center;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+input,
+select {
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    font-size: 1rem;
+}
+
+button {
+    padding: 12px;
+    background: #1976d2;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.link {
+    text-align: center;
+    margin-top: 10px;
+}
+
+.link a {
+    color: #1976d2;
+    text-decoration: none;
+}
+
+#message {
+    text-align: center;
+    margin-top: 12px;
+    font-weight: 600;
+}
+
+.attendance-panel {
+    margin-top: 24px;
+}
+
+.attendance-panel h3 {
+    margin-bottom: 12px;
+    color: #0d47a1;
+}
+
+.attendance-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.attendance-table th,
+.attendance-table td {
+    padding: 12px 14px;
+    border: 1px solid #e0e7ff;
+}
+
+.attendance-table th {
+    background: #e8f1ff;
+    color: #0d47a1;
+    text-align: left;
+}
+
+.attendance-table td {
+    color: #455a64;
+}
+
+.content-card {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 30px 32px;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+    text-align: left;
+    line-height: 1.7;
+}
+
+.content-card h3 {
+    color: #0d47a1;
+    margin-top: 0;
+    margin-bottom: 12px;
+    font-size: 1.4rem;
+}
+
+.content-card p {
+    margin-bottom: 12px;
+    color: #455a64;
+}
+
+.content-card strong {
+    color: #0d47a1;
+}
+
+.slider-section {
+    max-width: 1100px;
+    margin: 36px auto 0;
+    padding: 0 24px;
+}
+
+.slider-card {
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+.slider-image {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    display: block;
+}
+
+.slider-caption {
+    padding: 16px 20px 20px;
+    color: #455a64;
+    font-weight: 600;
+    text-align: center;
+}
+
+.slider-controls {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 12px;
+}
+
+.slider-controls button {
+    border: none;
+    background: #1976d2;
+    color: white;
+    padding: 10px 14px;
+    border-radius: 999px;
+    cursor: pointer;
+}
+
+@media (max-width: 700px) {
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .nav-links a {
+        margin: 0 8px;
+    }
+}
